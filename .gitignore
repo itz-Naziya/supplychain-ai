@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local storage & databases (keep .gitkeep)
+storage/*
+!storage/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+.env.*
+!.env.example

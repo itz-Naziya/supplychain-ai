@@ -1,0 +1,23 @@
+product_id,product_name,category,stock,daily_demand,lead_time_days,supplier,unit_cost,minimum_order_quantity,maximum_order_quantity
+SKU-101,Industrial Barcode Scanner,Electronics,120,5,7,Apex Components,89.50,10,150
+SKU-102,Thermal Label Printer,Electronics,18,4,5,Apex Components,145.00,10,150
+SKU-103,RFID Inventory Sensor,Electronics,0,6,10,Apex Components,42.00,20,250
+SKU-104,Corrugated Shipping Box 12x12,Packaging,1200,100,4,PackRight Supply,1.25,200,4000
+SKU-105,Heavy-Duty Packing Tape,Packaging,400,80,2,PackRight Supply,2.40,100,3000
+SKU-106,Pallet Stretch Wrap Roll,Packaging,45,15,4,PackRight Supply,18.75,25,600
+SKU-107,Cushion Bubble Mailer 10x13,Packaging,0,50,3,PackRight Supply,0.65,100,1000
+SKU-108,M8 Stainless Hex Bolt (Box 100),Fasteners,320,20,5,SteelCore Industrial,14.50,25,800
+SKU-109,M10 Lock Washer (Box 100),Fasteners,90,10,6,SteelCore Industrial,9.80,25,500
+SKU-110,Galvanized Anchor Stud,Fasteners,40,8,7,SteelCore Industrial,6.25,20,400
+SKU-111,Cut-Resistant Work Gloves,Safety Gear,250,12,5,SafeGuard Pro,7.50,20,500
+SKU-112,Safety Goggles Anti-Fog,Safety Gear,35,10,4,SafeGuard Pro,11.20,15,400
+SKU-113,N95 Particulate Respirator (Box 20),Safety Gear,0,25,6,SafeGuard Pro,24.00,20,800
+SKU-114,High-Visibility Safety Vest,Safety Gear,180,5,5,SafeGuard Pro,12.00,10,300
+SKU-115,Aluminum Extrusion Bar 2m,Raw Materials,150,10,18,Nordic Metals,34.50,20,400
+SKU-116,Cold-Rolled Steel Sheet 4x8,Raw Materials,200,6,21,Nordic Metals,78.00,10,250
+SKU-117,Copper Busbar Strip 1m,Raw Materials,60,4,20,Nordic Metals,52.00,15,200
+SKU-118,Industrial Lubricant 5L,Raw Materials,110,5,6,Nordic Metals,28.50,10,300
+SKU-119,Pneumatic Quick Coupler,Fasteners,210,10,4,SteelCore Industrial,16.40,20,400
+SKU-120,Warehouse Handheld PDA,Electronics,14,1,14,Apex Components,320.00,20,50
+SKU-121,ESD Anti-Static Mat,Electronics,55,3,7,Apex Components,46.00,10,200
+SKU-122,Steel Strapping Coil 1/2in,Packaging,36,4,6,SteelCore Industrial,64.00,10,200
